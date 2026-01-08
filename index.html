@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fertilizer Recommendation System</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            /* background: linear-gradient(to right, #a2ae9d, #333a2a); */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* background-image:
+        /* linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+        url("images/back.png"); */
+        
+        background-image:url("images/back.png");
+        background-repeat: no-repeat;
+         background-size: cover;
+        }
+
+        .home-container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease;
+        }
+
+        h1 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .open-btn {
+            padding: 12px 30px;
+            background: #4caf50;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 8px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .open-btn:hover {
+            background: #2e7d32;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="home-container">
+    <h1>🌱 Fertilizer Recommendation System</h1>
+    <p>
+        A smart system to recommend suitable fertilizers<br>
+        based on crop and soil details.
+    </p>
+
+    <!-- Button to open index.html -->
+    <a href="ferti.html" class="open-btn">Open System</a>
+</div>
+
+</body>
+</html>
+
